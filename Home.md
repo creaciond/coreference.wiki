@@ -20,4 +20,6 @@
 # Файлы и их суть
 * ```add_morphology.py```, ```add_morphology_conll.py``` — файлы, посвящённые "наслоению" морфологической разметки на уже имеющуюся.  
 Подробное описание алгоритмов в этих файлах см. на странице [Общий алгоритм для файлов _morphology.py](https://github.com/creaciond/coreference/wiki/Общий-алгоритм-для-файлов-_morphology.py) в этой wiki.
-* ```markup_to_opencorpora_xml.py``` — код, превращающий нашу внутреннюю разметку в XML-формат наподобие того, что используется сейчас в [Открытом корпусе русского языка](http://opencorpora.org).
+* ```markup_to_opencorpora_xml.py``` — код, превращающий нашу внутреннюю разметку в XML-формат наподобие того, что используется сейчас в [Открытом корпусе русского языка](http://opencorpora.org).  
+Подробное описание см. на странице [Конверсия в XML формат OpenCorpora
+](https://github.com/creaciond/coreference/wiki/Конверсия-в-XML-формат-OpenCorpora) этой wiki.
